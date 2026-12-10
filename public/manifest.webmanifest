@@ -1,0 +1,22 @@
+{
+  "name": "Zinnia Bangladesh",
+  "short_name": "Zinnia",
+  "description": "Traditional and modern Bangladeshi fashion — sarees, salwar kameez, kurtis, menswear, kidswear and accessories. Cash on delivery, nationwide shipping.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "en-BD",
+  "dir": "ltr",
+  "categories": ["shopping", "fashion", "lifestyle"],
+  "icons": [
+    {
+      "src": "/images/zinnia-logo.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "zinnia-launch-banner",
+    "image": "/images/banner.jpg",
+    "redirect_url": "/"
+  },
+  {
+    "id": "zinnia-saree-collection",
+    "image": "/images/banner.jpg",
+    "redirect_url": "/shop/sarees"
+  },
+  {
+    "id": "zinnia-festive-edit",
+    "image": "/images/banner.jpg",
+    "redirect_url": "/shop/festive-wear"
+  }
+]

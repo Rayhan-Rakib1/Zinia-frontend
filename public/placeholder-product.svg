@@ -1,0 +1,14 @@
+<svg width="400" height="400" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" role="img">
+  <title>No product image available</title>
+  <rect width="400" height="400" fill="#f3f2ef" class="bg"/>
+  <text x="50%" y="50%" font-family="Arial, sans-serif" font-size="24"
+        fill="#9b9b9b" text-anchor="middle" dominant-baseline="middle" class="text">
+    No Image
+  </text>
+  <style>
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #1e1e1e; }
+      .text { fill: #888; }
+    }
+  </style>
+</svg>
