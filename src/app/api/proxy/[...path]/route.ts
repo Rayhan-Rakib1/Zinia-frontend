@@ -44,9 +44,9 @@ function buildUpstreamHeaders(request: NextRequest) {
 
 async function proxyRequest(
   request: NextRequest,
-  context: { params: { path: string[] } } | { params: Promise<{ path: string[] }> }
+  context: { params: Promise<{ path: string[] }> }
 ) {
-  const { path } = await Promise.resolve(context.params);
+  const { path } = await context.params;
   const upstreamUrl = buildUpstreamUrl(path, request.nextUrl.search);
   const method = request.method.toUpperCase();
   const hasBody = !['GET', 'HEAD'].includes(method);
@@ -95,42 +95,42 @@ async function proxyRequest(
 
 export async function GET(
   request: NextRequest,
-  context: { params: { path: string[] } } | { params: Promise<{ path: string[] }> }
+  context: { params: Promise<{ path: string[] }> }
 ) {
   return proxyRequest(request, context);
 }
 
 export async function POST(
   request: NextRequest,
-  context: { params: { path: string[] } } | { params: Promise<{ path: string[] }> }
+  context: { params: Promise<{ path: string[] }> }
 ) {
   return proxyRequest(request, context);
 }
 
 export async function PUT(
   request: NextRequest,
-  context: { params: { path: string[] } } | { params: Promise<{ path: string[] }> }
+  context: { params: Promise<{ path: string[] }> }
 ) {
   return proxyRequest(request, context);
 }
 
 export async function PATCH(
   request: NextRequest,
-  context: { params: { path: string[] } } | { params: Promise<{ path: string[] }> }
+  context: { params: Promise<{ path: string[] }> }
 ) {
   return proxyRequest(request, context);
 }
 
 export async function DELETE(
   request: NextRequest,
-  context: { params: { path: string[] } } | { params: Promise<{ path: string[] }> }
+  context: { params: Promise<{ path: string[] }> }
 ) {
   return proxyRequest(request, context);
 }
 
 export async function OPTIONS(
   request: NextRequest,
-  context: { params: { path: string[] } } | { params: Promise<{ path: string[] }> }
+  context: { params: Promise<{ path: string[] }> }
 ) {
   return proxyRequest(request, context);
 }
